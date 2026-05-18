@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Activity 4</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(to right, cyan, lightgreen);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .form-container {
+            background-color: #000; /* Black background */
+            color: white; /* Make text readable */
+            width: 400px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        h2 {
+            text-align: center;
+            color: cyan;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+            color: lightgreen;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: none;
+            border-radius: 6px;
+            outline: none;
+            background-color: #222; /* dark input */
+            color: white; /* readable text */
+        }
+
+        select option {
+            color: black; /* dropdown options readable */
+            background-color: white;
+        }
+
+        input[type="text"]:focus,
+        input[type="number"]:focus,
+        select:focus {
+            box-shadow: 0 0 8px cyan;
+        }
+
+        .radio-group,
+        .checkbox-group {
+            margin-bottom: 15px;
+        }
+
+        .radio-group input,
+        .checkbox-group input {
+            accent-color: cyan; /* modern colored check/radio */
+        }
+
+        button {
+            width: 48%;
+            padding: 10px;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button[type="submit"] {
+            background-color: cyan;
+            color: black;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #00bcd4;
+        }
+
+        button[type="reset"] {
+            background-color: lightgreen;
+            color: black;
+        }
+
+        button[type="reset"]:hover {
+            background-color: #66bb6a;
+        }
+
+        .button-group {
+            display: flex;
+            justify-content: space-between;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="form-container">
+    <h2>User Information Form</h2>
+
+    <form action="" method="post">
+
+        <label>First Name</label>
+        <input type="text" name="firstname" required>
+
+        <label>Last Name</label>
+        <input type="text" name="lastname" required>
+
+        <label>Age</label>
+        <input type="number" name="age">
+
+        <label>Gender</label>
+        <div class="radio-group">
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+            <input type="radio" name="gender" value="other"> Other
+        </div>
+
+        <label>Hobbies</label>
+        <div class="checkbox-group">
+            <input type="checkbox" name="hobby[]" value="reading"> Reading<br>
+            <input type="checkbox" name="hobby[]" value="traveling"> Traveling<br>
+            <input type="checkbox" name="hobby[]" value="gaming"> Gaming<br>
+            <input type="checkbox" name="hobby[]" value="cycling"> Cycling<br>
+            <input type="checkbox" name="hobby[]" value="hiking"> Hiking
+        </div>
+
+        <label>Year Level</label>
+        <select name="year_level">
+            <option value="1st-year">1st Year</option>
+            <option value="2nd-year">2nd Year</option>
+            <option value="3rd-year">3rd Year</option>
+            <option value="4th-year">4th Year</option>
+        </select>
+
+        <div class="button-group">
+            <button type="submit">Submit</button>
+            <button type="reset">Clear</button>
+        </div>
+
+    </form>
+</div>
+
+</body>
+</html>

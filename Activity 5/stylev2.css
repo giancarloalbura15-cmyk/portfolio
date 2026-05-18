@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chinese-Themed Food Place</title>
+    <style>
+        /* General body settings */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #F7F1E1; /* Light beige background (subtle) */
+        }
+
+        /* Header */
+        .header {
+            width: 80%;
+            height: 250px;
+            background-color: #B22222; /* Maroon color */
+            margin: 50px auto;
+            border-radius: 20px;
+            text-align: center;
+            color: white;
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+            padding: 40px 0;
+        }
+
+        .header h1 {
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        .header p {
+            font-size: 18px;
+            font-weight: lighter;
+            margin-top: 10px;
+        }
+
+        /* Navbar */
+        .navbar {
+            width: 80%;
+            height: 60px;
+            background-color: #8B0000; /* Dark Red */
+            margin: 20px auto;
+            border-radius: 50px;
+            text-align: center;
+            color: white;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            font-weight: 500;
+            padding: 10px 15px;
+            transition: background-color 0.3s;
+        }
+
+        .navbar a:hover {
+            background-color: #D2691E; /* Golden color */
+            border-radius: 5px;
+        }
+
+        /* Main Section */
+        .main {
+            width: 80%;
+            min-height: 300px;
+            background-color: #B22222; /* Maroon */
+            color: white;
+            margin: 30px auto;
+            padding: 20px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .main h2 {
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        .footer {
+            width: 80%;
+            height: 100px;
+            background-color: #8B0000; /* Dark Red */
+            color: white;
+            margin: 30px auto;
+            border-radius: 20px;
+            text-align: center;
+            padding: 20px;
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .footer p {
+            font-size: 14px;
+            font-weight: lighter;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <div class="header">
+        <h1>Welcome to Our Chinese Food Place</h1>
+        <p>Experience authentic flavors and traditional dishes</p>
+    </div>
+
+    <!-- Navbar Section -->
+    <div class="navbar">
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">Order Online</a>
+        <a href="#">Contact Us</a>
+    </div>
+
+    <!-- Main Content Section -->
+    <div class="main">
+        <h2>Our Specialities</h2>
+        <p>Explore our wide variety of dishes made with fresh ingredients and traditional techniques!</p>
+    </div>
+
+    <!-- Footer Section -->
+    <div class="footer">
+        <p>© 2026 Chinese Food Place | All rights reserved.</p>
+    </div>
+
+</body>
+</html>
